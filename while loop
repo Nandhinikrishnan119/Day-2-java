@@ -1,0 +1,23 @@
+import java.util.Scanner;
+
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner scan = new Scanner(System.in);
+        int n = scan.nextInt();
+        int i=n;
+        while(i>=1)
+        {        System.out.print(i+" ");
+                    i--;  
+                    System.out.println("A");
+        }
+    }
+}
+
+Output:
+5
+5 A
+4 A
+3 A
+2 A
+1 A
