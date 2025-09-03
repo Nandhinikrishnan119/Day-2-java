@@ -1,0 +1,13 @@
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner scan = new Scanner(System.in);
+        char n = scan.next().charAt(0);
+        for(char i='Z';i>=n;i--)
+        System.out.print(i+" ");
+    }
+}
+Output:
+3
+Z Y X W V U T S R Q P O N M L K J I H G F E D C B A @ ? > = < ; : 9 8 7 6 5 4 3
